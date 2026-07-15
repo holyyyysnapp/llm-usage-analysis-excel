@@ -1,8 +1,10 @@
-[Overview]
+📊 LLM Usage Analysis (Excel Project)
+
+📌 Overview
 
 This project analyzes Large Language Model (LLM) usage data using Microsoft Excel, focusing on performance, reliability, and cost efficiency.
 
-[Dataset]
+📂 Dataset
 Contains 1000 records of LLM usage
 Includes:
 Model name
@@ -11,36 +13,35 @@ Cost
 User satisfaction
 Success rate
 Hallucination flag
-
-[Tools Used]
+🛠 Tools Used
 Microsoft Excel
 Pivot Tables
 Data Cleaning
 Data Visualization
 
-[Key Insights]
- Best Performing Model
+📊 Key Insights
+✅ Best Performing Model
 
 Claude AI achieved the highest user satisfaction, indicating superior response quality.
 
-[Highest Success Rate]
+✅ Highest Success Rate
 
 Mistral Large showed the highest success rate, demonstrating strong reliability.
 
-[Key Observation]
+⚠️ Key Observation
 
 There is a trade-off between user satisfaction and response reliability, depending on the model.
 
-[Dashboard Features]
+📈 Dashboard Features
 Model performance comparison
 Success rate analysis
 Hallucination tracking
 Cost efficiency metrics
 
-[Conclusion]
+🎯 Conclusion
 
 This analysis highlights how different LLMs perform across key metrics, helping in selecting the right model based on business needs.
 
-[Author]
+👤 Author
 
 Kelvin Adam Ruelos
